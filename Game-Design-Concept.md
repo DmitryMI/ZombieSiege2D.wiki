@@ -7,6 +7,7 @@ This game gives a player a chance to feel the fear and the horror of being lost 
 The game is a top-view RTS with elements of building simulator and survivor-horror. The player controls a set of survivors, which are capable of chopping trees, building structures and fighting. The gameplay consists of gathering resources out of the game map, using them to build some fortifications and fighting approaching waves of zombies. 
 
 Concept of a player's game view:
+
 ![Concept of a player's game view](https://user-images.githubusercontent.com/29873978/186781119-554b9c81-fea0-4ab2-9f7a-4fe94b6383cd.png)
 
 The player does not have a direct control of the survivors. Instead, player gives indirect orders (e.g., “chop N units of wood”, “build a tower here”) and the game finds the most suitable survivor for each order. This way the game is easy for unskilled players, and can be ported to touch-screen-controlled devices.
@@ -49,6 +50,7 @@ The GUI should show these elements:
 4. Mini-map
 
 Planned GUI scratch:
+
 ![Planned GUI scratch](https://user-images.githubusercontent.com/29873978/186781601-4c7ed6fd-3892-431c-b2bd-95db8b30d5d7.png)
 
 The heart of the game is economy management and good building strategy. Since all direct actions are performed by the survivors’ AI, the game does not depend on the player’s reaction or speed. 
@@ -79,11 +81,15 @@ Also, there should be a Esc-menu, that offers the user to save a game, load anot
 The Graphics heavily rely on pixel-art sprites and are completely 2D. The style should look like medieval or “makeshift”, despite the game is not settled in the past. This style selection highlights that everything is created by the survivors, who lack instruments and skills.
 
 Structure example. Note the simplicity of the building: it is definitely created by some unskilled villager
+
 ![Structure example. Note the simplicity of the building: it is definitely created by some unskilled villager.](https://user-images.githubusercontent.com/29873978/186781773-8d87d88f-2ac9-457c-8a89-aee869dd5fb5.png)
+
 Source: [https://opengameart.org/content/gnomish-buildings](https://opengameart.org/content/gnomish-buildings)
 
 Survivor sprite example. Note that it is easy for an artist to draw exchangeable clothes or armor for them:
+
 ![изображение](https://user-images.githubusercontent.com/29873978/186781832-033aeb16-1f1c-4c0f-aa6b-a6df4add836e.png)
+
 Source: [https://opengameart.org/content/4-direction-isometric-human-male-standing-walk-attack](https://opengameart.org/content/4-direction-isometric-human-male-standing-walk-attack)
 
 Sounds
@@ -108,7 +114,8 @@ Zombies are a bit faster than a survivor, which forces the player to build, not 
 
 If the zombie sees no survivors in the open, they start to hit the occupies structures: e.g., archer-towers or houses. If even this is impossible (e.g., zombie cannot find a path to any target), then the zombie starts hitting the closest unoccupied structure. The game should prevent usage of “maze-strategy”. Player should be not able to build a complicated maze, where the pathfinding algorithms gets stuck and the zombies die delivering zero damage to the player. One approach is: if the shortest path to the target is much longer, then the distance to the target, the zombie selects to hit the closest obstacle and not to walk along the path.
 
-Example of a maze. The target with a long-range weapon is OP, because a stupid zombie will die before inflicting any damage. Instead, a clever zombie must break the walls.:
+Example of a maze. The target with a long-range weapon is OP, because a stupid zombie will die before inflicting any damage. Instead, a clever zombie must break the walls:
+
 ![Example of a maze](https://user-images.githubusercontent.com/29873978/186781951-17c13036-cc4f-4b00-8b6e-133ad2fc583d.png)
 
 ### Notes on Survivor AI
