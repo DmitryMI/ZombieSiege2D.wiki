@@ -1,4 +1,4 @@
-# Zombie Siege 2D - SFML-based game for Windows
+# Zombie Siege 2D - UE-based game for Windows
 
 ## 1. General Information
 
